@@ -13,6 +13,7 @@ import { TypeOrmConfigService } from './config/database/typeorm-config.service';
 import { AddressModule } from './app/address/address.module';
 import { UserModule } from './app/user/user.module';
 import { AuthModule } from './app/auth/auth.module';
+import { CategoryModule } from './app/category/category.module';
 
 const envFile =
   process.env.NODE_ENV === 'production'
@@ -36,6 +37,7 @@ const envFile =
     AddressModule,
     UserModule,
     AuthModule,
+    CategoryModule,
   ],
   controllers: [],
   providers: [
