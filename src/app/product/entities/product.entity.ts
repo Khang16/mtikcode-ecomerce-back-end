@@ -5,7 +5,14 @@ import {
   decimalColumnTransformer,
   nullableDecimalColumn,
 } from 'src/share/utils/decimalColumnTransformer';
-import { Column, DeleteDateColumn, Entity, Index, JoinColumn, ManyToOne } from 'typeorm';
+import {
+  Column,
+  DeleteDateColumn,
+  Entity,
+  Index,
+  JoinColumn,
+  ManyToOne,
+} from 'typeorm';
 
 @Entity()
 export class Product extends BaseUuidEntity {

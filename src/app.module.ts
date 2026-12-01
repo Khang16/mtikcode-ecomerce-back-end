@@ -16,6 +16,7 @@ import { AuthModule } from './app/auth/auth.module';
 import { CategoryModule } from './app/category/category.module';
 import { ProductImageModule } from './app/product-image/product-image.module';
 import { ProductModule } from './app/product/product.module';
+import { EmailModule } from './app/email/email.module';
 
 const envFile =
   process.env.NODE_ENV === 'production'
@@ -42,6 +43,7 @@ const envFile =
     CategoryModule,
     ProductImageModule,
     ProductModule,
+    EmailModule,
   ],
   controllers: [],
   providers: [
