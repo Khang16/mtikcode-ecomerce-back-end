@@ -1,7 +1,8 @@
 import { User } from 'src/app/user/entities/user.entity';
 import { BaseUuidEntity } from 'src/config/database/base-uuid.entity';
-import { Column, Index, JoinColumn, ManyToOne } from 'typeorm';
+import { Column, Entity, Index, JoinColumn, ManyToOne } from 'typeorm';
 
+@Entity()
 export class Session extends BaseUuidEntity {
   @Index()
   @Column({ type: 'uuid' })

@@ -2,7 +2,9 @@ import { ConfigService } from '@nestjs/config';
 import { TypeOrmModuleOptions, TypeOrmOptionsFactory } from '@nestjs/typeorm';
 import { DATABASE_CONFIG } from './database.config';
 import { SnakeNamingStrategy } from 'typeorm-naming-strategies';
+import { Injectable } from '@nestjs/common';
 
+@Injectable()
 export class TypeOrmConfigService implements TypeOrmOptionsFactory {
   constructor(private readonly config: ConfigService) {}
   createTypeOrmOptions(): TypeOrmModuleOptions {
